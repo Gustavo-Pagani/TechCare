@@ -101,48 +101,48 @@ O que entra:
 - [X] 28 - Criar banco PostgreSQL/PostGIS a partir do DER e carregar os arquivos da etapa 13  
       Responsável: Andre
 
+
+
+**Front-end**
+
+- [x] 11 - Visão Geral: cards e dois gráficos Chart.js, 60+ e 80+, lendo da API  
+      Responsável:
+
+- [X] 12 - Análise por APG: mapa Leaflet com as 17 APGs e painel de detalhes  
+      Responsável:
+
+- [X] 13 - Perfis de Cuidado: trocar os percentuais simulados 60/23/12/5 pelos calculados  
+      Responsável:
+
+
+
+- [X] 29 - API FastAPI com endpoints de indicadores gerais e por APG  
+      Responsável:
+
+
+- [X] 30 - Conferir se cards, gráficos e mapa batem com o que a API devolve  
+      Responsável:
+
+
+- [X] 31 - Definir corte de alta renda e aplicar o ajuste socioeconômico na demanda  
+      Responsável:
+
+- [X] 32 - Índice de pressão territorial e cores no mapa  
+      Responsável:
+
+- [X] 33 - Testar navegação e layout em desktop e celular  
+      Responsável:
+
+- [X] 34 - README final e apresentação  
+      Responsável:
+
+
+
 ### Revisão
 
 ### Em andamento
 
 ### A fazer - P0
-
-**Front-end**
-
-- [ ] 11 - Visão Geral: cards e dois gráficos Chart.js, 60+ e 80+, lendo da API  
-      Responsável:
-
-- [ ] 12 - Análise por APG: mapa Leaflet com as 17 APGs e painel de detalhes  
-      Responsável:
-
-- [ ] 13 - Perfis de Cuidado: trocar os percentuais simulados 60/23/12/5 pelos calculados  
-      Responsável:
-
-**Dados - 13 etapas, nesta ordem. As etapas 1 e 2 já estão em andamento (ver acima). O banco só começa depois da etapa 13.**
-
-**Banco e API**
-
-- [ ] 29 - API FastAPI com endpoints de indicadores gerais e por APG  
-      Responsável:
-
-**Qualidade**
-
-- [ ] 30 - Conferir se cards, gráficos e mapa batem com o que a API devolve  
-      Responsável:
-
-### A fazer - P1
-
-- [ ] 31 - Definir corte de alta renda e aplicar o ajuste socioeconômico na demanda  
-      Responsável:
-
-- [ ] 32 - Índice de pressão territorial e cores no mapa  
-      Responsável:
-
-- [ ] 33 - Testar navegação e layout em desktop e celular  
-      Responsável:
-
-- [ ] 34 - README final e apresentação  
-      Responsável:
 
 ## 4. Dependências
 
@@ -151,6 +151,7 @@ O que entra:
 - 29 (API) depende de 28
 - 11, 12 e 13 (telas com dados) dependem de 29
 - 31 (ajuste por renda) depende de 22 (etapa 8) e de 25 (etapa 11)
+
 
 ## 5. Tecnologias
 
