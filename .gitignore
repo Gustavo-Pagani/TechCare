@@ -20,3 +20,4 @@ Thumbs.db
 
 # Logs
 *.log
+database/scripts/1-Extrair PDFs/02_extrair_pmas.py
